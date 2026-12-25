@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25T16:57:32.523377+00:00",
- "count": 61,
+ "updated": "2026-12-25T17:22:54.875719+00:00",
+ "count": 68,
  "jobs": [
+  {
+   "id": "arb-remote-senior-oracle-data-engineer-karlsruhe-133997",
+   "title": "Senior Oracle Data Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "logo": "",
+   "tags": [
+    "customer cluster finance",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-25",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997"
+  },
   {
    "id": "1139489",
    "title": "Senior Security Engineer",
@@ -15,6 +30,21 @@
    "salary_max": 165000,
    "date": "2026-12-24",
    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489"
+  },
+  {
+   "id": "arb-remote-senior-product-engineer-germany-133291",
+   "title": "Senior Product Engineer (m/f/x)",
+   "company": "Makersite GmbH",
+   "logo": "",
+   "tags": [
+    "product",
+    "remote"
+   ],
+   "location": "Remote job",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-24",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291"
   },
   {
    "id": "1139484",
@@ -269,6 +299,27 @@
    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116"
   },
   {
+   "id": "rem-2091138",
+   "title": "Senior React Full-stack Developer",
+   "company": "Lemon.io",
+   "logo": "https://remotive.com/job/2091138/logo",
+   "tags": [
+    ".net",
+    "android",
+    "aws",
+    "c++",
+    "fullstack",
+    "golang",
+    "ios",
+    "java"
+   ],
+   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-18",
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138"
+  },
+  {
    "id": "1139034",
    "title": "HealthShare Engineer (Remote Opportunity)",
    "company": "VetsEZ",
@@ -332,6 +383,27 @@
    "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937"
   },
   {
+   "id": "rem-2069746",
+   "title": "Tech Lead Full-Stack Rails Engineer",
+   "company": "Mitre Media",
+   "logo": "https://remotive.com/job/2069746/logo",
+   "tags": [
+    "api",
+    "css",
+    "docker",
+    "elasticsearch",
+    "fullstack",
+    "html",
+    "javascript",
+    "kubernetes"
+   ],
+   "location": "USA, Canada, USA timezones",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-14",
+   "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
+  },
+  {
    "id": "1138829",
    "title": "Technical Support Engineer Contract",
    "company": "CertifyOS",
@@ -393,6 +465,27 @@
    "salary_max": 0,
    "date": "2026-12-08",
    "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756"
+  },
+  {
+   "id": "rem-2091045",
+   "title": "Tier III Service Desk Engineer",
+   "company": "Unio Digital",
+   "logo": "https://remotive.com/job/2091045/logo",
+   "tags": [
+    "azure",
+    "cisco",
+    "security",
+    "video",
+    "documentation",
+    "hardware",
+    "helpdesk",
+    "onboarding"
+   ],
+   "location": "Worldwide",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-07",
+   "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
   },
   {
    "id": "1138680",
@@ -500,6 +593,27 @@
    "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532"
   },
   {
+   "id": "rem-2091165",
+   "title": "Full-Stack Developer",
+   "company": "Fluence International, Inc.",
+   "logo": "https://remotive.com/job/2091165/logo",
+   "tags": [
+    "admin",
+    "api",
+    "aws",
+    "backend",
+    "cloud",
+    "docker",
+    "frontend",
+    "fullstack"
+   ],
+   "location": "Worldwide",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-11-29",
+   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
+  },
+  {
    "id": "1138239",
    "title": "Senior Software Engineer, Cloud Networking",
    "company": "Vultr",
@@ -568,6 +682,23 @@
    "salary_max": 0,
    "date": "2026-11-26",
    "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184"
+  },
+  {
+   "id": "rem-2091179",
+   "title": "WordPress Theme & Plugin Developer",
+   "company": "Steward Web Development",
+   "logo": "https://remotive.com/job/2091179/logo",
+   "tags": [
+    "fullstack",
+    "wordpress",
+    "oop",
+    "themes"
+   ],
+   "location": "Americas, LATAM, Canada, USA timezones",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-11-24",
+   "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
   },
   {
    "id": "1137914",
