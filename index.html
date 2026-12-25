@@ -67,57 +67,47 @@ Built by <a href="https://yasir-abdul-rehman-portfolio.vercel.app/">Yasir Abdul 
 </footer>
 </div>
 <script>
-let jobs=[],skill="All",page=1;const PER=12;let saved=new Set(JSON.parse(localStorage.getItem("savedJobs")||"[]"));
+let jobs=[],skill="All",page=1;const PER=12;
+let saved=new Set(JSON.parse(localStorage.getItem("savedJobs")||"[]"));
 const SKILLS=["All","React","JavaScript","TypeScript","Frontend","Next.js","Senior","Full Stack"];
 const chips=document.getElementById("chips");
 SKILLS.forEach(s=>{const b=document.createElement("button");b.className="chip"+(s==="All"?" on":"");b.textContent=s;b.onclick=()=>{skill=s;page=1;document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c.textContent===s));render()};chips.appendChild(b)});
 const money=n=>"$"+Math.round(n/1000)+"k";
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function toggleSave(id,btn){saved.has(id)?saved.delete(id):saved.add(id);localStorage.setItem("savedJobs",JSON.stringify([...saved]));btn.classList.toggle("on",saved.has(id));btn.textContent=saved.has(id)?"★":"☆";if(document.getElementById("filter").value==="saved")render()}
+function goPage(n){page=n;render();window.scrollTo({top:420,behavior:"smooth"})}
 function render(){
- const q=document.getElementById("q").value.toLowerCase(),sort=document.getElementById("sort").value,filter=document.getElementById("filter").value;
+ const q=document.getElementById("q").value.toLowerCase();
+ const sort=document.getElementById("sort").value;
+ const filter=document.getElementById("filter").value;
  let list=jobs.filter(j=>{
-   const hay=(j.title+" "+j.company+" "+j.tags.join(" ")).toLowerCase();
-   if(filter==="salary"&&!j.salary_max)return false;
-   if(filter==="saved"&&!saved.has(j.id))return false;
-   return hay.includes(q)&&(skill==="All"||hay.includes(skill.toLowerCase().replace(".js","").replace(" ",""))||hay.includes(skill.toLowerCase()));
+  const hay=(j.title+" "+j.company+" "+j.tags.join(" ")).toLowerCase();
+  if(filter==="salary"&&!j.salary_max)return false;
+  if(filter==="saved"&&!saved.has(j.id))return false;
+  return hay.includes(q)&&(skill==="All"||hay.includes(skill.toLowerCase()));
  });
  if(sort==="salary")list=[...list].sort((a,b)=>b.salary_max-a.salary_max);
  const app=document.getElementById("app");
  if(!list.length){app.innerHTML='<div class="empty">No jobs match that search yet. Try another skill.</div>';return}
- const pages=Math.ceil(list.length/PER); if(page>pages)page=pages;
+ const pages=Math.ceil(list.length/PER);if(page>pages)page=pages;
  const slice=list.slice((page-1)*PER,page*PER);
  const week=Date.now()-7*864e5;
- app.innerHTML='<div class="grid">'+slice.map(j=>`
+ let html='<div class="grid">'+slice.map(j=>`
  <article class="card">
   <button class="save ${saved.has(j.id)?"on":""}" title="Save job" onclick="toggleSave('${j.id}',this)">${saved.has(j.id)?"★":"☆"}</button>
   <div class="co"><span class="logo">${j.logo?`<img src="${esc(j.logo)}" alt="" loading="lazy" onerror="this.remove()">`:esc((j.company||"?")[0])}</span>${esc(j.company)} ${new Date(j.date)>week?'<span class="new">NEW</span>':""}</div>
   <h3>${esc(j.title)}</h3>
   <div class="meta"><span>📍 ${esc(j.location)}</span><span>🗓 ${esc(j.date)}</span>${j.salary_max?`<span class="salary">${money(j.salary_min)}–${money(j.salary_max)} / year</span>`:""}</div>
-  <div class="tags">${j.tags.slice(0,5).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
+  <div class="tags">${j.tags.slice(0,5).map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div>
   <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply Now ↗</a>
- </article>`).join("")+"</div>"+
- (pages>1?'<nav class="pager"><button '+(page===1?"disabled":"")+' onclick="page--;render();scrollTo({top:420,behavior:\'smooth\'})">← Prev</button>'+
- Array.from({length:pages},(_,i)=>`<button class="${page===i+1?"on":""}" onclick="page=${i+1};render();scrollTo({top:420,behavior:'smooth'})">${i+1}</button>`).join("")+
- '<button '+(page===pages?"disabled":"")+' onclick="page++;render();scrollTo({top:420,behavior:\'smooth\'})">Next →</button></nav>':"")+
- `<p style="text-align:center;color:#8B8BA7;margin-top:18px;font-size:14px">Showing ${slice.length} of ${list.length} jobs · Page ${page} of ${pages}</p>`;
-}
-document.getElementById("q").value.toLowerCase(),sort=document.getElementById("sort").value;
- let list=jobs.filter(j=>{
-   const hay=(j.title+" "+j.company+" "+j.tags.join(" ")).toLowerCase();
-   return hay.includes(q)&&(skill==="All"||hay.includes(skill.toLowerCase().replace(".js","").replace(" ",""))||hay.includes(skill.toLowerCase()));
- });
- if(sort==="salary")list=[...list].sort((a,b)=>b.salary_max-a.salary_max);
- const app=document.getElementById("app");
- if(!list.length){app.innerHTML='<div class="empty">No jobs match that search yet. Try another skill.</div>';return}
- app.innerHTML='<div class="grid">'+list.map(j=>`
- <article class="card">
-  <div class="co"><span class="logo">${j.logo?`<img src="${esc(j.logo)}" alt="" loading="lazy" onerror="this.remove()">`:esc((j.company||"?")[0])}</span>${esc(j.company)}</div>
-  <h3>${esc(j.title)}</h3>
-  <div class="meta"><span>📍 ${esc(j.location)}</span><span>🗓 ${esc(j.date)}</span>${j.salary_max?`<span class="salary">${money(j.salary_min)}–${money(j.salary_max)} / year</span>`:""}</div>
-  <div class="tags">${j.tags.slice(0,5).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
-  <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply on Remote OK ↗</a>
  </article>`).join("")+"</div>";
+ if(pages>1){
+  html+='<nav class="pager"><button '+(page===1?"disabled":"")+' onclick="goPage(page-1)">← Prev</button>';
+  for(let i=1;i<=pages;i++)html+=`<button class="${page===i?"on":""}" onclick="goPage(${i})">${i}</button>`;
+  html+='<button '+(page===pages?"disabled":"")+' onclick="goPage(page+1)">Next →</button></nav>';
+ }
+ html+=`<p style="text-align:center;color:#8B8BA7;margin-top:18px;font-size:14px">Showing ${slice.length} of ${list.length} jobs · Page ${page} of ${pages}</p>`;
+ app.innerHTML=html;
 }
 document.getElementById("q").addEventListener("input",()=>{page=1;render()});
 document.getElementById("filter").addEventListener("change",()=>{page=1;render()});
