@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T12:18:48.017189+00:00",
- "count": 71,
+ "updated": "2026-12-26T21:09:41.058044+00:00",
+ "count": 72,
  "jobs": [
   {
    "id": "arb-remote-senior-python-backend-engineer-berlin-427375",
@@ -62,18 +62,18 @@
    "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163"
   },
   {
-   "id": "arb-remote-sr-data-platform-engineer-448429",
-   "title": "Sr Data Platform Engineer",
-   "company": "dataiku",
+   "id": "arb-remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
+   "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
+   "company": "Datadog",
    "logo": "",
    "tags": [
-    "enterprise data & analytics"
+    "enterprise sales engineering"
    ],
    "location": "Remote",
    "salary_min": 0,
    "salary_max": 0,
    "date": "2026-12-26",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429"
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968"
   },
   {
    "id": "arb-remote-sr-data-platform-engineer-440338",
@@ -102,6 +102,21 @@
    "salary_max": 0,
    "date": "2026-12-25",
    "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332"
+  },
+  {
+   "id": "arb-founder-associate-intern-ai-first-startup-zurich-432965",
+   "title": "Founder Associate Intern (AI-First Startup)",
+   "company": "HeyEla AI AG",
+   "logo": "",
+   "tags": [
+    "remote",
+    "business operations"
+   ],
+   "location": "Z\u00fcrich",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-25",
+   "url": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965"
   },
   {
    "id": "1139489",
@@ -333,14 +348,14 @@
    "company": "Nectar",
    "logo": "",
    "tags": [
+    "react",
+    "typescript",
+    "senior",
     "exec",
     "design",
     "saas",
-    "react",
     "sys admin",
-    "technical",
-    "customer support",
-    "dev"
+    "technical"
    ],
    "location": "Palo Alto",
    "salary_min": 250000,
@@ -354,11 +369,11 @@
    "company": "NinjaOne",
    "logo": "",
    "tags": [
+    "senior",
     "dev",
     "design",
     "customer support",
     "exec",
-    "senior",
     "ops",
     "engineer",
     "digital nomad"
@@ -375,14 +390,14 @@
    "company": "Lemon.io",
    "logo": "https://remotive.com/job/2091138/logo",
    "tags": [
+    "react",
+    "next.js",
+    "wordpress",
+    "php",
+    "shopify",
     ".net",
     "android",
-    "aws",
-    "c++",
-    "fullstack",
-    "golang",
-    "ios",
-    "java"
+    "aws"
    ],
    "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
    "salary_min": 0,
@@ -424,11 +439,11 @@
    "company": "Reign",
    "logo": "",
    "tags": [
+    "shopify",
     "marketing",
     "ops",
     "engineer",
-    "ecommerce",
-    "shopify"
+    "ecommerce"
    ],
    "location": "U.S.",
    "salary_min": 0,
@@ -459,14 +474,14 @@
    "company": "Mitre Media",
    "logo": "https://remotive.com/job/2069746/logo",
    "tags": [
-    "api",
+    "react",
+    "javascript",
+    "html",
     "css",
+    "api",
     "docker",
     "elasticsearch",
-    "fullstack",
-    "html",
-    "javascript",
-    "kubernetes"
+    "fullstack"
    ],
    "location": "USA, Canada, USA timezones",
    "salary_min": 0,
@@ -564,14 +579,14 @@
    "company": "BHG Financial",
    "logo": "",
    "tags": [
+    "react",
+    "typescript",
+    "full stack",
     "dev",
     "design",
     "c sharp",
-    "react",
     "redis",
-    "front end",
-    "education",
-    "full stack"
+    "front end"
    ],
    "location": "Remote, Florida",
    "salary_min": 0,
@@ -585,14 +600,14 @@
    "company": "SimSpace Corporation",
    "logo": "",
    "tags": [
+    "senior",
     "infosec",
     "design",
     "sys admin",
     "technical",
     "customer support",
     "dev",
-    "testing",
-    "marketing"
+    "testing"
    ],
    "location": "Worldwide",
    "salary_min": 110000,
@@ -648,14 +663,14 @@
    "company": "Maximum Technologies, Inc.",
    "logo": "",
    "tags": [
+    "typescript",
     "redis",
     "grafana",
     "sys admin",
     "infosec",
     "python",
     "customer support",
-    "dev",
-    "testing"
+    "dev"
    ],
    "location": "Toronto",
    "salary_min": 0,
@@ -669,14 +684,14 @@
    "company": "Fluence International, Inc.",
    "logo": "https://remotive.com/job/2091165/logo",
    "tags": [
+    "react",
+    "next.js",
+    "javascript",
+    "frontend",
     "admin",
     "api",
     "aws",
-    "backend",
-    "cloud",
-    "docker",
-    "frontend",
-    "fullstack"
+    "backend"
    ],
    "location": "Worldwide",
    "salary_min": 0,
@@ -704,14 +719,14 @@
    "company": "Loopio Inc.",
    "logo": "",
    "tags": [
-    "dev",
-    "design",
-    "amazon",
     "react",
-    "hr",
-    "python",
-    "education",
-    "docker"
+    "javascript",
+    "typescript",
+    "php",
+    "senior",
+    "node",
+    "dev",
+    "design"
    ],
    "location": "Toronto",
    "salary_min": 125300,
@@ -802,14 +817,14 @@
    "company": "Supabase",
    "logo": "",
    "tags": [
+    "javascript",
+    "typescript",
     "dev",
     "design",
     "front end",
     "customer support",
     "testing",
-    "marketing",
-    "virtual assistant",
-    "javascript"
+    "marketing"
    ],
    "location": "Worldwide",
    "salary_min": 0,
@@ -865,14 +880,14 @@
    "company": "GT",
    "logo": "",
    "tags": [
-    "design",
     "react",
+    "senior",
+    "design",
     "sys admin",
     "infosec",
     "python",
     "consulting",
-    "docker",
-    "technical"
+    "docker"
    ],
    "location": "Warsaw",
    "salary_min": 0,
@@ -886,9 +901,9 @@
    "company": "Buoyant",
    "logo": "",
    "tags": [
+    "senior",
     "golang",
     "dev",
-    "senior",
     "golang",
     "engineer",
     "digital nomad"
@@ -905,14 +920,14 @@
    "company": "Silver.dev",
    "logo": "",
    "tags": [
+    "javascript",
+    "typescript",
+    "node",
     "design",
     "sys admin",
     "exec",
     "technical",
-    "customer support",
-    "dev",
-    "testing",
-    "javascript"
+    "customer support"
    ],
    "location": "Worldwide",
    "salary_min": 60000,
@@ -926,14 +941,14 @@
    "company": "CivilGrid",
    "logo": "",
    "tags": [
+    "senior",
     "infosec",
     "design",
     "dev",
     "marketing",
     "exec",
     "devops",
-    "cloud",
-    "senior"
+    "cloud"
    ],
    "location": "Boston",
    "salary_min": 137318,
@@ -968,14 +983,14 @@
    "company": "Wagmo",
    "logo": "",
    "tags": [
+    "react",
+    "typescript",
+    "senior",
     "dev",
     "design",
-    "react",
     "sys admin",
     "python",
-    "django",
-    "typescript",
-    "senior"
+    "django"
    ],
    "location": "Worldwide",
    "salary_min": 100000,
@@ -989,14 +1004,14 @@
    "company": "Onebrief",
    "logo": "",
    "tags": [
+    "senior",
     "design",
     "ansible",
     "grafana",
     "sys admin",
     "infosec",
     "python",
-    "docker",
-    "technical"
+    "docker"
    ],
    "location": "Worldwide",
    "salary_min": 180000,
@@ -1010,9 +1025,9 @@
    "company": "Sotheby\u00e2\u0080\u0099s",
    "logo": "",
    "tags": [
+    "senior",
     "golang",
     "dev",
-    "senior",
     "sales",
     "engineer",
     "digital nomad"
@@ -1029,10 +1044,10 @@
    "company": "Rain",
    "logo": "",
    "tags": [
+    "senior",
     "golang",
     "finance",
     "mobile",
-    "senior",
     "medical",
     "engineer",
     "backend"
@@ -1049,14 +1064,14 @@
    "company": "Wrapbook",
    "logo": "",
    "tags": [
+    "javascript",
+    "typescript",
+    "senior",
+    "node",
     "dev",
     "design",
     "amazon",
-    "sys admin",
-    "backend",
-    "infosec",
-    "python",
-    "education"
+    "sys admin"
    ],
    "location": "Worldwide",
    "salary_min": 0,
@@ -1070,14 +1085,14 @@
    "company": "Vytalize Health",
    "logo": "",
    "tags": [
+    "senior",
     "dev",
     "design",
     "infosec",
     "python",
     "docker",
     "technical",
-    "recruiter",
-    "customer support"
+    "recruiter"
    ],
    "location": "Kansas ",
    "salary_min": 0,
@@ -1126,13 +1141,13 @@
    "logo": "",
    "tags": [
     "full stack",
+    "angular",
     "front end",
     "python",
     "dev",
     "testing",
     "web dev",
-    "quality assurance",
-    "devops"
+    "quality assurance"
    ],
    "location": "Worldwide",
    "salary_min": 0,
@@ -1165,14 +1180,14 @@
    "company": "Pivotal Health",
    "logo": "",
    "tags": [
+    "senior",
     "dev",
     "front end",
     "python",
     "customer support",
     "design",
     "admin",
-    "exec",
-    "senior"
+    "exec"
    ],
    "location": "New York City",
    "salary_min": 190000,
@@ -1207,14 +1222,14 @@
    "company": "Astrolite Tech Solutions LLC",
    "logo": "",
    "tags": [
+    "javascript",
+    "junior",
+    "html",
+    "css",
     "design",
     "designer",
     "part time",
-    "digital nomad",
-    "dev",
-    "sys admin",
-    "technical",
-    "javascript"
+    "digital nomad"
    ],
    "location": "Saint-Python, ",
    "salary_min": 0,
@@ -1228,14 +1243,14 @@
    "company": "Acro Commerce",
    "logo": "",
    "tags": [
-    "education",
-    "customer support",
-    "exec",
-    "content writing",
-    "excel",
-    "golang",
-    "medical",
-    "front end"
+    "react",
+    "javascript",
+    "typescript",
+    "wordpress",
+    "html",
+    "css",
+    "shopify",
+    "education"
    ],
    "location": "Kelowna, Kelowna, British Columbia, Canada",
    "salary_min": 0,

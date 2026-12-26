@@ -1,9 +1,13 @@
 """Fetch remote developer jobs from the Remote OK API and save a clean JSON feed."""
 import json, urllib.request, datetime, pathlib
 
-TAGS = ["react", "javascript", "frontend", "typescript", "dev", "engineer", "web-dev"]
-KEYS = ["developer","engineer","frontend","front-end","react","javascript","typescript","full stack","full-stack","web dev","software","ui "]
+TAGS = ["react", "javascript", "frontend", "typescript", "dev", "engineer", "web-dev", "wordpress"]
+KEYS = ["developer","engineer","frontend","front-end","react","javascript","typescript","full stack","full-stack","web dev","software","ui ","wordpress","junior","intern"]
 OUT = pathlib.Path(__file__).parent / "data" / "jobs.json"
+KEEP = ["react","next.js","nextjs","javascript","typescript","frontend","front-end","wordpress","php","junior","internship","intern","senior","full stack","node","vue","angular","html","css","tailwind","shopify"]
+def clean_tags(tags):
+    tags=[str(x).lower() for x in tags]
+    return sorted(tags, key=lambda x: KEEP.index(x) if x in KEEP else 99)[:8]
 
 def fetch(tag):
     req = urllib.request.Request(f"https://remoteok.com/api?tags={tag}",
@@ -31,7 +35,7 @@ def fetch_arbeitnow(jobs):
             jobs[jid] = {
                 "id": jid, "title": title,
                 "company": (item.get("company_name") or "").strip(),
-                "logo": "", "tags": [x.lower() for x in item.get("tags", [])][:8],
+                "logo": "", "tags": clean_tags(item.get("tags", [])),
                 "location": item.get("location") or "Remote",
                 "salary_min": 0, "salary_max": 0, "date": date,
                 "url": item.get("url") or "https://www.arbeitnow.com",
@@ -60,7 +64,7 @@ def fetch_remotive(jobs):
                 "id": jid, "title": title,
                 "company": (item.get("company_name") or "").strip(),
                 "logo": item.get("company_logo") or "",
-                "tags": [x.lower() for x in item.get("tags", [])][:8],
+                "tags": clean_tags(item.get("tags", [])),
                 "location": item.get("candidate_required_location") or "Worldwide",
                 "salary_min": 0, "salary_max": 0,
                 "date": (item.get("publication_date") or "")[:10],
@@ -85,7 +89,7 @@ def main():
                     "title": item.get("position", "").strip(),
                     "company": item.get("company", "").strip(),
                     "logo": item.get("company_logo") or "",
-                    "tags": [t for t in item.get("tags", [])][:8],
+                    "tags": clean_tags(item.get("tags", [])),
                     "location": item.get("location") or "Worldwide",
                     "salary_min": item.get("salary_min") or 0,
                     "salary_max": item.get("salary_max") or 0,

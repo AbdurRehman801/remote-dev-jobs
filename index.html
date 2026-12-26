@@ -69,7 +69,7 @@ Built by <a href="https://yasir-abdul-rehman-portfolio.vercel.app/">Yasir Abdul 
 <script>
 let jobs=[],skill="All",page=1;const PER=12;
 let saved=new Set(JSON.parse(localStorage.getItem("savedJobs")||"[]"));
-const SKILLS=["All","React","JavaScript","TypeScript","Frontend","Next.js","Senior","Full Stack"];
+const SKILLS=["All","React","JavaScript","TypeScript","Frontend","Next.js","WordPress","Junior","Internship","Senior","Full Stack"];
 const chips=document.getElementById("chips");
 SKILLS.forEach(s=>{const b=document.createElement("button");b.className="chip"+(s==="All"?" on":"");b.textContent=s;b.onclick=()=>{skill=s;page=1;document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c.textContent===s));render()};chips.appendChild(b)});
 const money=n=>"$"+Math.round(n/1000)+"k";
@@ -84,7 +84,9 @@ function render(){
   const hay=(j.title+" "+j.company+" "+j.tags.join(" ")).toLowerCase();
   if(filter==="salary"&&!j.salary_max)return false;
   if(filter==="saved"&&!saved.has(j.id))return false;
-  return hay.includes(q)&&(skill==="All"||hay.includes(skill.toLowerCase()));
+  const SYN={junior:["junior","entry level","entry-level","associate"],internship:["intern","internship","trainee"]};
+  const terms=SYN[skill.toLowerCase()]||[skill.toLowerCase()];
+  return hay.includes(q)&&(skill==="All"||terms.some(x=>hay.includes(x)));
  });
  if(sort==="salary")list=[...list].sort((a,b)=>b.salary_max-a.salary_max);
  const app=document.getElementById("app");
