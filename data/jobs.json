@@ -1,7 +1,130 @@
 {
- "updated": "2026-12-26T21:09:41.058044+00:00",
- "count": 72,
+ "updated": "2026-12-27T12:33:11.059942+00:00",
+ "count": 75,
  "jobs": [
+  {
+   "id": "arb-remote-senior-network-engineer-bonn-313227",
+   "title": "Senior Network Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "logo": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-27",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227"
+  },
+  {
+   "id": "arb-remote-cloud-platform-engineer-betrieb-bonn-395908",
+   "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+   "company": "virtual7 GmbH",
+   "logo": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-27",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908"
+  },
+  {
+   "id": "arb-remote-senior-cloud-software-engineer-bonn-115614",
+   "title": "Senior Cloud Software Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "logo": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-27",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614"
+  },
+  {
+   "id": "arb-remote-developer-advocate-france-350338",
+   "title": "Developer Advocate (France)",
+   "company": "Adapty.io",
+   "logo": "",
+   "tags": [
+    "adapty"
+   ],
+   "location": "Remote",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-27",
+   "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338"
+  },
+  {
+   "id": "arb-remote-software-test-engineer-bern-151541",
+   "title": "Software Test Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "logo": "",
+   "tags": [
+    "software engineering",
+    "remote"
+   ],
+   "location": "Remote job",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-27",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541"
+  },
+  {
+   "id": "1139530",
+   "title": "Full Stack Software Engineer",
+   "company": "SkyCell AG",
+   "logo": "",
+   "tags": [
+    "react",
+    "typescript",
+    "full stack",
+    "dev",
+    "design",
+    "front end",
+    "infosec",
+    "docker"
+   ],
+   "location": "Worldwide",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-26",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530"
+  },
+  {
+   "id": "1139534",
+   "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+   "company": "CrowdStrike",
+   "logo": "",
+   "tags": [
+    "devops"
+   ],
+   "location": "US Only",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-26",
+   "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534"
+  },
+  {
+   "id": "arb-remote-software-engineer-operations-research-212898",
+   "title": "Software Engineer, Operations Research",
+   "company": "Circuithub",
+   "logo": "",
+   "tags": [
+    "software engineering"
+   ],
+   "location": "Remote",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-26",
+   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898"
+  },
   {
    "id": "arb-remote-senior-python-backend-engineer-berlin-427375",
    "title": "Senior Python Backend Engineer (m/f/x)",
@@ -48,34 +171,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050"
   },
   {
-   "id": "arb-remote-ai-process-forward-deployed-engineer-62163",
-   "title": "AI Process Forward Deployed Engineer",
-   "company": "Camunda",
-   "logo": "",
-   "tags": [
-    "sales"
-   ],
-   "location": "Remote",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-26",
-   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163"
-  },
-  {
-   "id": "arb-remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
-   "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
-   "company": "Datadog",
-   "logo": "",
-   "tags": [
-    "enterprise sales engineering"
-   ],
-   "location": "Remote",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-26",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968"
-  },
-  {
    "id": "arb-remote-sr-data-platform-engineer-440338",
    "title": "Sr Data Platform Engineer",
    "company": "dataiku",
@@ -88,35 +183,6 @@
    "salary_max": 0,
    "date": "2026-12-26",
    "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338"
-  },
-  {
-   "id": "arb-devops-engineer-w-m-remote-134332",
-   "title": "DevOps Engineer W/M (remote) \ud83c\uddea\ud83c\uddfa",
-   "company": "Pennylane SAS",
-   "logo": "",
-   "tags": [
-    "tech"
-   ],
-   "location": "Remote",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-25",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332"
-  },
-  {
-   "id": "arb-founder-associate-intern-ai-first-startup-zurich-432965",
-   "title": "Founder Associate Intern (AI-First Startup)",
-   "company": "HeyEla AI AG",
-   "logo": "",
-   "tags": [
-    "remote",
-    "business operations"
-   ],
-   "location": "Z\u00fcrich",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-25",
-   "url": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965"
   },
   {
    "id": "1139489",
@@ -754,20 +820,6 @@
    "salary_max": 140000,
    "date": "2026-11-27",
    "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229"
-  },
-  {
-   "id": "1138184",
-   "title": "Enterprise Sales Engineer - Germany",
-   "company": "Datadog",
-   "logo": "",
-   "tags": [
-    "devops"
-   ],
-   "location": "Europe",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-11-26",
-   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184"
   },
   {
    "id": "1137914",
