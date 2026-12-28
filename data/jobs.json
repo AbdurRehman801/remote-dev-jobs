@@ -1,51 +1,78 @@
 {
- "updated": "2026-12-27T12:33:11.059942+00:00",
- "count": 75,
+ "updated": "2026-12-28T15:24:32.729659+00:00",
+ "count": 70,
  "jobs": [
   {
-   "id": "arb-remote-senior-network-engineer-bonn-313227",
-   "title": "Senior Network Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
+   "id": "arb-informationssicherheit-junior-berlin-462362",
+   "title": "Informationssicherheit - Junior (m/w/d)",
+   "company": "SICODA GmbH",
    "logo": "",
    "tags": [
-    "customer cluster defense & public security",
-    "remote"
+    "remote",
+    "it security"
    ],
-   "location": "Homeoffice",
+   "location": "Berlin",
    "salary_min": 0,
    "salary_max": 0,
-   "date": "2026-12-27",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227"
+   "date": "2026-12-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/sicoda-gmbh/informationssicherheit-junior-berlin-462362"
   },
   {
-   "id": "arb-remote-cloud-platform-engineer-betrieb-bonn-395908",
-   "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
-   "company": "virtual7 GmbH",
+   "id": "arb-ai-engineer-berlin-389152",
+   "title": "AI Engineer (m/w/d)",
+   "company": "Presales Unleashed GmbH",
    "logo": "",
    "tags": [
-    "customer cluster defense & public security",
-    "remote"
+    "remote",
+    "data scientist"
    ],
-   "location": "Homeoffice",
+   "location": "Berlin",
    "salary_min": 0,
    "salary_max": 0,
-   "date": "2026-12-27",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908"
+   "date": "2026-12-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-389152"
   },
   {
-   "id": "arb-remote-senior-cloud-software-engineer-bonn-115614",
-   "title": "Senior Cloud Software Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
+   "id": "arb-remote-senior-forward-deployed-engineer-118664",
+   "title": "Senior Forward Deployed Engineer",
+   "company": "Camunda",
    "logo": "",
    "tags": [
-    "customer cluster defense & public security",
-    "remote"
+    "sales"
    ],
-   "location": "Homeoffice",
+   "location": "Remote",
    "salary_min": 0,
    "salary_max": 0,
    "date": "2026-12-27",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614"
+   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664"
+  },
+  {
+   "id": "arb-remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
+   "title": "Middle/Senior/Staff Site Reliability Engineer (K8s)",
+   "company": "Npv",
+   "logo": "",
+   "tags": [
+    "pulsepoint"
+   ],
+   "location": "Remote",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-27",
+   "url": "https://www.arbeitnow.com/jobs/companies/npv/remote-middle-senior-staff-site-reliability-engineer-k8s-46387"
+  },
+  {
+   "id": "arb-remote-senior-value-engineer-public-sector-227908",
+   "title": "Senior Value Engineer - Public Sector",
+   "company": "celonis",
+   "logo": "",
+   "tags": [
+    "value engineering"
+   ],
+   "location": "Remote",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-27",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908"
   },
   {
    "id": "arb-remote-developer-advocate-france-350338",
@@ -110,79 +137,6 @@
    "salary_max": 0,
    "date": "2026-12-26",
    "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534"
-  },
-  {
-   "id": "arb-remote-software-engineer-operations-research-212898",
-   "title": "Software Engineer, Operations Research",
-   "company": "Circuithub",
-   "logo": "",
-   "tags": [
-    "software engineering"
-   ],
-   "location": "Remote",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-26",
-   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898"
-  },
-  {
-   "id": "arb-remote-senior-python-backend-engineer-berlin-427375",
-   "title": "Senior Python Backend Engineer (m/f/x)",
-   "company": "Makersite GmbH",
-   "logo": "",
-   "tags": [
-    "technology",
-    "remote"
-   ],
-   "location": "Remote job",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-26",
-   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375"
-  },
-  {
-   "id": "arb-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
-   "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-   "company": "virtual7 GmbH",
-   "logo": "",
-   "tags": [
-    "customer cluster healthcare",
-    "remote"
-   ],
-   "location": "Homeoffice",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-26",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951"
-  },
-  {
-   "id": "arb-remote-senior-staff-product-engineer-full-stack-koln-26050",
-   "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
-   "company": "epilot GmbH",
-   "logo": "",
-   "tags": [
-    "tech",
-    "remote"
-   ],
-   "location": "Remote job",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-26",
-   "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050"
-  },
-  {
-   "id": "arb-remote-sr-data-platform-engineer-440338",
-   "title": "Sr Data Platform Engineer",
-   "company": "dataiku",
-   "logo": "",
-   "tags": [
-    "enterprise data & analytics"
-   ],
-   "location": "Remote",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-26",
-   "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338"
   },
   {
    "id": "1139489",
@@ -449,27 +403,6 @@
    "salary_max": 0,
    "date": "2026-12-18",
    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116"
-  },
-  {
-   "id": "rem-2091138",
-   "title": "Senior React Full-stack Developer",
-   "company": "Lemon.io",
-   "logo": "https://remotive.com/job/2091138/logo",
-   "tags": [
-    "react",
-    "next.js",
-    "wordpress",
-    "php",
-    "shopify",
-    ".net",
-    "android",
-    "aws"
-   ],
-   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-18",
-   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138"
   },
   {
    "id": "1139034",
@@ -799,27 +732,6 @@
    "salary_max": 167000,
    "date": "2026-11-27",
    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202"
-  },
-  {
-   "id": "1138229",
-   "title": "Senior Data Engineer",
-   "company": "Lemon.io",
-   "logo": "",
-   "tags": [
-    "dev",
-    "engineer",
-    "full time",
-    "python",
-    "git",
-    "sql",
-    "architecture",
-    "mongo"
-   ],
-   "location": "Worldwide",
-   "salary_min": 50000,
-   "salary_max": 140000,
-   "date": "2026-11-27",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229"
   },
   {
    "id": "1137914",
