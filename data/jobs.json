@@ -1,92 +1,138 @@
 {
- "updated": "2026-12-28T15:24:32.729659+00:00",
- "count": 70,
+ "updated": "2026-12-29T14:26:11.654877+00:00",
+ "count": 71,
  "jobs": [
   {
-   "id": "arb-informationssicherheit-junior-berlin-462362",
-   "title": "Informationssicherheit - Junior (m/w/d)",
-   "company": "SICODA GmbH",
+   "id": "arb-remote-senior-sales-engineer-berlin-348174",
+   "title": "Senior Sales Engineer (m/w/d)",
+   "company": "Natuvion GmbH",
    "logo": "",
    "tags": [
-    "remote",
-    "it security"
+    "sales",
+    "remote"
    ],
-   "location": "Berlin",
+   "location": "Remote job",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-29",
+   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sales-engineer-berlin-348174"
+  },
+  {
+   "id": "arb-remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
+   "title": "Senior Data Engineer - Data Platform & Analytics (m/f/x) - Based in Germany",
+   "company": "Cara Care",
+   "logo": "",
+   "tags": [
+    "health",
+    "wellness and fitness",
+    "remote"
+   ],
+   "location": "Germany",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-29",
+   "url": "https://www.arbeitnow.com/jobs/companies/cara-care/remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907"
+  },
+  {
+   "id": "arb-remote-product-engineer-germany-275520",
+   "title": "Product Engineer",
+   "company": "Reversinglabs",
+   "logo": "",
+   "tags": [
+    "research",
+    "computer software",
+    "remote"
+   ],
+   "location": "Germany",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-29",
+   "url": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520"
+  },
+  {
+   "id": "arb-remote-senior-product-engineer-germany-76337",
+   "title": "Senior Product Engineer (m/f/x)",
+   "company": "Makersite GmbH",
+   "logo": "",
+   "tags": [
+    "product",
+    "remote"
+   ],
+   "location": "Remote job",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-29",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-76337"
+  },
+  {
+   "id": "arb-remote-android-engineer-creative-app-146110",
+   "title": "Android Engineer - Creative App",
+   "company": "ElevenLabs",
+   "logo": "",
+   "tags": [
+    "engineering & product"
+   ],
+   "location": "Remote",
    "salary_min": 0,
    "salary_max": 0,
    "date": "2026-12-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/sicoda-gmbh/informationssicherheit-junior-berlin-462362"
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-android-engineer-creative-app-146110"
   },
   {
-   "id": "arb-ai-engineer-berlin-389152",
-   "title": "AI Engineer (m/w/d)",
-   "company": "Presales Unleashed GmbH",
+   "id": "arb-remote-mobile-engineer-elevenmusic-258275",
+   "title": "Mobile Engineer - ElevenMusic",
+   "company": "ElevenLabs",
    "logo": "",
    "tags": [
-    "remote",
-    "data scientist"
+    "engineering & product"
    ],
-   "location": "Berlin",
+   "location": "Remote",
    "salary_min": 0,
    "salary_max": 0,
    "date": "2026-12-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-389152"
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-mobile-engineer-elevenmusic-258275"
   },
   {
-   "id": "arb-remote-senior-forward-deployed-engineer-118664",
-   "title": "Senior Forward Deployed Engineer",
-   "company": "Camunda",
+   "id": "arb-remote-full-stack-engineer-elevencreative-enterprise-74494",
+   "title": "Full-Stack Engineer - ElevenCreative Enterprise",
+   "company": "ElevenLabs",
    "logo": "",
    "tags": [
-    "sales"
+    "engineering & product"
    ],
    "location": "Remote",
    "salary_min": 0,
    "salary_max": 0,
-   "date": "2026-12-27",
-   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664"
+   "date": "2026-12-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-elevencreative-enterprise-74494"
   },
   {
-   "id": "arb-remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
-   "title": "Middle/Senior/Staff Site Reliability Engineer (K8s)",
-   "company": "Npv",
+   "id": "arb-remote-full-stack-engineer-ads-engine-267944",
+   "title": "Full-Stack Engineer - Ads Engine",
+   "company": "ElevenLabs",
    "logo": "",
    "tags": [
-    "pulsepoint"
+    "engineering & product"
    ],
    "location": "Remote",
    "salary_min": 0,
    "salary_max": 0,
-   "date": "2026-12-27",
-   "url": "https://www.arbeitnow.com/jobs/companies/npv/remote-middle-senior-staff-site-reliability-engineer-k8s-46387"
+   "date": "2026-12-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-ads-engine-267944"
   },
   {
-   "id": "arb-remote-senior-value-engineer-public-sector-227908",
-   "title": "Senior Value Engineer - Public Sector",
-   "company": "celonis",
+   "id": "arb-remote-full-stack-engineer-creative-agents-126813",
+   "title": "Full-Stack Engineer - Creative Agents",
+   "company": "ElevenLabs",
    "logo": "",
    "tags": [
-    "value engineering"
+    "engineering & product"
    ],
    "location": "Remote",
    "salary_min": 0,
    "salary_max": 0,
-   "date": "2026-12-27",
-   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908"
-  },
-  {
-   "id": "arb-remote-developer-advocate-france-350338",
-   "title": "Developer Advocate (France)",
-   "company": "Adapty.io",
-   "logo": "",
-   "tags": [
-    "adapty"
-   ],
-   "location": "Remote",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-27",
-   "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338"
+   "date": "2026-12-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-creative-agents-126813"
   },
   {
    "id": "arb-remote-software-test-engineer-bern-151541",
@@ -699,20 +745,6 @@
    "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
   },
   {
-   "id": "1138239",
-   "title": "Senior Software Engineer, Cloud Networking",
-   "company": "Vultr",
-   "logo": "",
-   "tags": [
-    "devops"
-   ],
-   "location": "US Only",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-11-28",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239"
-  },
-  {
    "id": "1138202",
    "title": "Senior Software Developer",
    "company": "Loopio Inc.",
@@ -1080,23 +1112,6 @@
    "salary_max": 0,
    "date": "2026-09-23",
    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-prenosis-1137427"
-  },
-  {
-   "id": "1137387",
-   "title": "Software Engineer",
-   "company": "Mirantis",
-   "logo": "",
-   "tags": [
-    "golang",
-    "dev",
-    "engineer",
-    "digital nomad"
-   ],
-   "location": "Worldwide",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-09-12",
-   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-mirantis-1137387"
   },
   {
    "id": "1137062",
