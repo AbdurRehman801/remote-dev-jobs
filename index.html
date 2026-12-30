@@ -36,6 +36,12 @@ h3{font-family:Sora;font-size:19px;line-height:1.35}
 .tags{display:flex;flex-wrap:wrap;gap:7px}.tag{font-size:12px;font-weight:600;color:#7DD3FC;border:1px solid #23405A;background:#0E1B2A;border-radius:999px;padding:4px 10px}
 .apply{margin-top:auto;text-align:center;background:linear-gradient(90deg,#6366F1,#8B5CF6);color:#fff;text-decoration:none;font-weight:700;border-radius:13px;padding:13px;transition:.2s}
 .apply:hover{filter:brightness(1.15)}
+.badges{display:flex;flex-wrap:wrap;gap:7px}
+.tzbadge{font-size:12px;font-weight:700;color:#A78BFA;border:1px solid #3B2E63;background:#1B1533;border-radius:999px;padding:4px 10px}
+.pfbadge{font-size:12px;font-weight:700;color:#FBBF24;border:1px solid #5A4512;background:#2A2008;border-radius:999px;padding:4px 10px}
+.btnrow{display:flex;gap:10px;margin-top:auto}.btnrow .apply{flex:1;margin-top:0}
+.company{flex:1;text-align:center;border:1px solid #34344D;color:#C7C7D9;text-decoration:none;font-weight:700;border-radius:13px;padding:13px;transition:.2s}
+.company:hover{border-color:#8B5CF6;color:#fff}
 .empty{text-align:center;color:#9CA3C7;padding:60px 0;font-size:17px}
 footer{margin-top:56px;color:#8B8BA7;font-size:14px;line-height:1.8;text-align:center}
 footer a{color:#A78BFA}
@@ -56,7 +62,8 @@ footer a{color:#A78BFA}
 <p style="color:#6B6B85;font-size:13px;margin-bottom:14px">Jobs via <a href="https://remoteok.com" style="color:#8B8BA7">Remote OK</a> &amp; <a href="https://www.arbeitnow.com" style="color:#8B8BA7">Arbeitnow</a> &amp; <a href="https://remotive.com" style="color:#8B8BA7">Remotive</a></p>
 <div class="controls">
 <input id="q" type="search" placeholder="Search title, company or skill… e.g. React">
-<select id="filter"><option value="all">All jobs</option><option value="salary">Salary listed</option><option value="saved">★ Saved by me</option></select>
+<select id="filter"><option value="all">All jobs</option><option value="salary">Salary listed</option><option value="saved">★ Saved by me</option><option value="nopayfirst">Hide pay-first sites</option></select>
+<select id="tz" title="Timezone overlap"><option value="any">🌐 Any timezone</option><option value="worldwide">Worldwide</option><option value="asia">Asia / Pakistan overlap</option><option value="europe">Europe overlap</option><option value="americas">Americas</option></select>
 <select id="sort"><option value="new">Newest first</option><option value="salary">Highest salary</option></select>
 </div>
 <div class="chips" id="chips"></div>
@@ -74,16 +81,47 @@ const chips=document.getElementById("chips");
 SKILLS.forEach(s=>{const b=document.createElement("button");b.className="chip"+(s==="All"?" on":"");b.textContent=s;b.onclick=()=>{skill=s;page=1;document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c.textContent===s));render()};chips.appendChild(b)});
 const money=n=>"$"+Math.round(n/1000)+"k";
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// Timezone-overlap buckets, derived only from what the listing itself states
+// (location + tags). A job can sit in several buckets; unknown stays unknown.
+const TZ_RULES={
+ worldwide:/\b(worldwide|anywhere|global)\b/i,
+ asia:/\b(asia|apac|pakistan|india|bengaluru|bangalore|singapore|middle east|uae|dubai|philippines|vietnam|indonesia|malaysia|thailand|japan|korea|china|hong kong|taiwan|sri lanka|bangladesh|nepal)\b/i,
+ europe:/\b(europe|emea|germany|berlin|munich|poland|warsaw|zurich|zürich|switzerland|france|paris|netherlands|amsterdam|spain|madrid|portugal|lisbon|italy|ireland|dublin|united kingdom|london|uk|sweden|stockholm|norway|denmark|finland|austria|vienna|belgium|czech|romania|ukraine|estonia|greece|croatia|hungary|bulgaria|serbia|slovakia|lithuania|latvia)\b/i,
+ americas:/\b(americas?|us only|only us|usa|u\.s\.|united states|canada|latam|latin america|brazil|mexico|argentina|colombia|chile|peru|toronto|vancouver|new york|boston|kansas|arlington|palo alto|florida|kelowna|austin|seattle|denver|chicago|atlanta|california|texas|ontario|british columbia)\b/i
+};
+const TZ_LABEL={worldwide:"🌐 Worldwide",asia:"🕐 Asia overlap",europe:"🕐 Europe overlap",americas:"🕐 Americas"};
+function tzBuckets(j){
+ const text=((j.location||"")+" "+(j.tags||[]).join(" ")).toLowerCase();
+ return Object.keys(TZ_RULES).filter(k=>TZ_RULES[k].test(text));
+}
+function tzMatch(j,want){
+ if(want==="any")return true;
+ const b=tzBuckets(j);
+ if(want==="worldwide")return b.includes("worldwide");
+ return b.includes(want)||b.includes("worldwide"); // worldwide overlaps every timezone
+}
+// Boards that may ask job seekers to pay before applying. Matched by the
+// apply-link hostname only; company link is a search, never an invented URL.
+const PAY_FIRST_HOSTS=["remoteok.com","remotive.com","weworkremotely.com","flexjobs.com","dynamitejobs.com","workingnomads.com","jobgether.com"];
+function isPayFirst(j){
+ try{const h=new URL(j.url).hostname.replace(/^www\./,"").toLowerCase();return PAY_FIRST_HOSTS.includes(h)}catch(e){return false}
+}
+function companySearch(j){
+ return "https://www.google.com/search?q="+encodeURIComponent((j.company||"")+" careers jobs apply");
+}
 function toggleSave(id,btn){saved.has(id)?saved.delete(id):saved.add(id);localStorage.setItem("savedJobs",JSON.stringify([...saved]));btn.classList.toggle("on",saved.has(id));btn.textContent=saved.has(id)?"★":"☆";if(document.getElementById("filter").value==="saved")render()}
 function goPage(n){page=n;render();window.scrollTo({top:420,behavior:"smooth"})}
 function render(){
  const q=document.getElementById("q").value.toLowerCase();
  const sort=document.getElementById("sort").value;
  const filter=document.getElementById("filter").value;
+ const tz=document.getElementById("tz").value;
  let list=jobs.filter(j=>{
   const hay=(j.title+" "+j.company+" "+j.tags.join(" ")).toLowerCase();
   if(filter==="salary"&&!j.salary_max)return false;
   if(filter==="saved"&&!saved.has(j.id))return false;
+  if(filter==="nopayfirst"&&isPayFirst(j))return false;
+  if(!tzMatch(j,tz))return false;
   const SYN={junior:["junior","entry level","entry-level","associate"],internship:["intern","internship","trainee"]};
   const terms=SYN[skill.toLowerCase()]||[skill.toLowerCase()];
   return hay.includes(q)&&(skill==="All"||terms.some(x=>hay.includes(x)));
@@ -101,7 +139,8 @@ function render(){
   <h3>${esc(j.title)}</h3>
   <div class="meta"><span>📍 ${esc(j.location)}</span><span>🗓 ${esc(j.date)}</span>${j.salary_max?`<span class="salary">${money(j.salary_min)}–${money(j.salary_max)} / year</span>`:""}</div>
   <div class="tags">${j.tags.slice(0,5).map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div>
-  <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply Now ↗</a>
+  ${(tzBuckets(j).length||isPayFirst(j))?`<div class="badges">${tzBuckets(j).map(b=>`<span class="tzbadge">${TZ_LABEL[b]}</span>`).join("")}${isPayFirst(j)?'<span class="pfbadge">Pay-first board</span>':""}</div>`:""}
+  ${isPayFirst(j)&&j.company?`<div class="btnrow"><a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply Now ↗</a><a class="company" href="${esc(companySearch(j))}" target="_blank" rel="noopener" title="Find ${esc(j.company)} careers page and apply direct">Company site ↗</a></div>`:`<a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply Now ↗</a>`}
  </article>`).join("")+"</div>";
  if(pages>1){
   html+='<nav class="pager"><button '+(page===1?"disabled":"")+' onclick="goPage(page-1)">← Prev</button>';
@@ -114,6 +153,7 @@ function render(){
 document.getElementById("q").addEventListener("input",()=>{page=1;render()});
 document.getElementById("filter").addEventListener("change",()=>{page=1;render()});
 document.getElementById("sort").addEventListener("change",render);
+document.getElementById("tz").addEventListener("change",()=>{page=1;render()});
 fetch("data/jobs.json").then(r=>r.json()).then(d=>{
  jobs=d.jobs;
  document.getElementById("sTotal").textContent=d.count;
