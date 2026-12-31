@@ -1,82 +1,196 @@
 {
- "updated": "2026-12-30T13:33:35.235881+00:00",
- "count": 67,
+ "updated": "2026-12-31T13:47:45.251985+00:00",
+ "count": 71,
  "jobs": [
   {
-   "id": "arb-forward-deployed-ai-engineer-berlin-235448",
-   "title": "Forward Deployed AI Engineer (m/w/d)",
-   "company": "ANGEHEUERT GmbH Personalberatung",
+   "id": "arb-remote-senior-site-reliability-engineer-sre-berlin-368399",
+   "title": "Senior Site Reliability Engineer (SRE) m/f/x",
+   "company": "Makersite GmbH",
+   "logo": "",
+   "tags": [
+    "technology",
+    "remote"
+   ],
+   "location": "Remote job",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-31",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-site-reliability-engineer-sre-berlin-368399"
+  },
+  {
+   "id": "arb-remote-senior-network-engineer-bonn-395545",
+   "title": "Senior Network Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "logo": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-31",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-395545"
+  },
+  {
+   "id": "arb-remote-cloud-platform-engineer-betrieb-bonn-23235",
+   "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+   "company": "virtual7 GmbH",
+   "logo": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-31",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-23235"
+  },
+  {
+   "id": "arb-remote-senior-cloud-software-engineer-bonn-122405",
+   "title": "Senior Cloud Software Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "logo": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-31",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-122405"
+  },
+  {
+   "id": "arb-graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497",
+   "title": "Graphic Design Intern (Unpaid)- SaaS, Branding & Marketing - fully remote",
+   "company": "IndieKidz GmbH",
    "logo": "",
    "tags": [
     "remote",
-    "system and network administration"
+    "graphic arts and communication design"
    ],
    "location": "Berlin",
    "salary_min": 0,
    "salary_max": 0,
-   "date": "2026-12-30",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448"
+   "date": "2026-12-31",
+   "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497"
   },
   {
-   "id": "arb-remote-senior-oracle-data-engineer-karlsruhe-192686",
-   "title": "Senior Oracle Data Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
+   "id": "arb-remote-forward-deployed-ai-engineer-koln-288044",
+   "title": "Forward Deployed AI Engineer (m/w/d)",
+   "company": "ANGEHEUERT GmbH",
    "logo": "",
    "tags": [
-    "customer cluster finance",
+    "it",
     "remote"
    ],
    "location": "Homeoffice",
    "salary_min": 0,
    "salary_max": 0,
-   "date": "2026-12-30",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-192686"
+   "date": "2026-12-31",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044"
   },
   {
-   "id": "arb-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765",
-   "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-   "company": "virtual7 GmbH",
+   "id": "arb-remote-devex-engineering-manager-406714",
+   "title": "DevEx Engineering Manager",
+   "company": "prolific",
    "logo": "",
    "tags": [
-    "customer cluster healthcare",
-    "remote"
-   ],
-   "location": "Homeoffice",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-30",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765"
-  },
-  {
-   "id": "arb-remote-systems-engineering-manager-uk-government-and-public-sector-443736",
-   "title": "Systems Engineering Manager, UK Government and Public Sector.",
-   "company": "purestorage",
-   "logo": "",
-   "tags": [
-    "sales"
+    "engineering"
    ],
    "location": "Remote",
    "salary_min": 0,
    "salary_max": 0,
-   "date": "2026-12-29",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-systems-engineering-manager-uk-government-and-public-sector-443736"
+   "date": "2026-12-31",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-devex-engineering-manager-406714"
   },
   {
-   "id": "arb-remote-senior-elixir-engineer-netherlands-415664",
-   "title": "Senior Elixir Engineer",
-   "company": "Driftrock",
+   "id": "arb-remote-junior-system-engineer-apeldoorn-191996",
+   "title": "Junior System Engineer",
+   "company": "The Trainee Company",
    "logo": "",
    "tags": [
-    "engineering",
-    "marketing and advertising",
-    "engineering team",
+    "business & ict",
     "remote"
    ],
-   "location": "Netherlands",
+   "location": "Werken op afstand",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-31",
+   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/remote-junior-system-engineer-apeldoorn-191996"
+  },
+  {
+   "id": "1139586",
+   "title": "Lead Salesforce Developer",
+   "company": "Fundingo",
+   "logo": "",
+   "tags": [
+    "salesforce",
+    "dev",
+    "design",
+    "infosec",
+    "education",
+    "consulting",
+    "technical",
+    "customer support"
+   ],
+   "location": "Worldwide",
+   "salary_min": 130000,
+   "salary_max": 160000,
+   "date": "2026-12-30",
+   "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586"
+  },
+  {
+   "id": "arb-remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
+   "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
+   "company": "Autexis AG",
+   "logo": "",
+   "tags": [
+    "process",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-30",
+   "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179"
+  },
+  {
+   "id": "1139578",
+   "title": "Founding Software Engineer",
+   "company": "Neuroscale AI",
+   "logo": "",
+   "tags": [
+    "react",
+    "javascript",
+    "typescript",
+    "dev",
+    "design",
+    "saas",
+    "redis",
+    "hr"
+   ],
+   "location": "Worldwide",
+   "salary_min": 150000,
+   "salary_max": 200000,
+   "date": "2026-12-29",
+   "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578"
+  },
+  {
+   "id": "1139576",
+   "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+   "company": "NVIDIA",
+   "logo": "",
+   "tags": [
+    "devops"
+   ],
+   "location": "US Only",
    "salary_min": 0,
    "salary_max": 0,
    "date": "2026-12-29",
-   "url": "https://www.arbeitnow.nl/jobs/companies/driftrock/remote-senior-elixir-engineer-netherlands-415664"
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576"
   },
   {
    "id": "1139558",
@@ -268,20 +382,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380"
   },
   {
-   "id": "1139354",
-   "title": "Senior Cybersecurity Engineer, Incident Commander",
-   "company": "NVIDIA",
-   "logo": "",
-   "tags": [
-    "devops"
-   ],
-   "location": "US Only",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-21",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354"
-  },
-  {
    "id": "1139336",
    "title": "Staff Engineer / Tech Lead- HazardHub",
    "company": "Guidewire",
@@ -392,20 +492,6 @@
    "salary_max": 0,
    "date": "2026-12-18",
    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116"
-  },
-  {
-   "id": "1139034",
-   "title": "HealthShare Engineer (Remote Opportunity)",
-   "company": "VetsEZ",
-   "logo": "",
-   "tags": [
-    "devops"
-   ],
-   "location": "US Only",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-16",
-   "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034"
   },
   {
    "id": "1138965",
@@ -665,27 +751,6 @@
    "salary_max": 0,
    "date": "2026-12-04",
    "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532"
-  },
-  {
-   "id": "rem-2091165",
-   "title": "Full-Stack Developer",
-   "company": "Fluence International, Inc.",
-   "logo": "https://remotive.com/job/2091165/logo",
-   "tags": [
-    "react",
-    "next.js",
-    "javascript",
-    "frontend",
-    "admin",
-    "api",
-    "aws",
-    "backend"
-   ],
-   "location": "Worldwide",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-11-29",
-   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
   },
   {
    "id": "1138202",
