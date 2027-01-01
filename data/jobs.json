@@ -1,110 +1,101 @@
 {
- "updated": "2026-12-31T13:47:45.251985+00:00",
- "count": 71,
+ "updated": "2027-01-01T14:23:44.368224+00:00",
+ "count": 70,
  "jobs": [
   {
-   "id": "arb-remote-senior-site-reliability-engineer-sre-berlin-368399",
-   "title": "Senior Site Reliability Engineer (SRE) m/f/x",
-   "company": "Makersite GmbH",
+   "id": "arb-ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+   "title": "KI-Entwickler Fullstack \u2013 KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+   "company": "Rockstardevelopers GmbH",
    "logo": "",
    "tags": [
-    "technology",
+    "remote",
+    "software development"
+   ],
+   "location": "Stuttgart",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2027-01-01",
+   "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040"
+  },
+  {
+   "id": "arb-remote-data-analytics-engineer-bonn-237718",
+   "title": "Data Analytics Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "logo": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2027-01-01",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718"
+  },
+  {
+   "id": "arb-remote-senior-gca-infrastructure-engineer-bonn-66362",
+   "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "logo": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2027-01-01",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362"
+  },
+  {
+   "id": "arb-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+   "title": "Cloud DevSecOps Engineer \u2013 Software Supply Chain Security (m/w/d)",
+   "company": "virtual7 GmbH",
+   "logo": "",
+   "tags": [
+    "customer cluster defense & public security",
+    "remote"
+   ],
+   "location": "Homeoffice",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2027-01-01",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944"
+  },
+  {
+   "id": "arb-remote-quality-engineer-software-testing-abnahme-koln-152464",
+   "title": "Quality Engineer \u2013 Software Testing & Abnahme (w/m/d)",
+   "company": "Timetoact Group",
+   "logo": "",
+   "tags": [
+    "intern",
+    "professional",
+    "engineering",
+    "remote",
+    "kontakt thomas",
+    "benefits standard",
+    "faq professional"
+   ],
+   "location": "K\u00f6ln",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-31",
+   "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464"
+  },
+  {
+   "id": "arb-remote-software-test-engineer-bern-281286",
+   "title": "Software Test Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "logo": "",
+   "tags": [
+    "software engineering",
     "remote"
    ],
    "location": "Remote job",
    "salary_min": 0,
    "salary_max": 0,
    "date": "2026-12-31",
-   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-site-reliability-engineer-sre-berlin-368399"
-  },
-  {
-   "id": "arb-remote-senior-network-engineer-bonn-395545",
-   "title": "Senior Network Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "logo": "",
-   "tags": [
-    "customer cluster defense & public security",
-    "remote"
-   ],
-   "location": "Homeoffice",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-31",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-395545"
-  },
-  {
-   "id": "arb-remote-cloud-platform-engineer-betrieb-bonn-23235",
-   "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
-   "company": "virtual7 GmbH",
-   "logo": "",
-   "tags": [
-    "customer cluster defense & public security",
-    "remote"
-   ],
-   "location": "Homeoffice",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-31",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-23235"
-  },
-  {
-   "id": "arb-remote-senior-cloud-software-engineer-bonn-122405",
-   "title": "Senior Cloud Software Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "logo": "",
-   "tags": [
-    "customer cluster defense & public security",
-    "remote"
-   ],
-   "location": "Homeoffice",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-31",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-122405"
-  },
-  {
-   "id": "arb-graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497",
-   "title": "Graphic Design Intern (Unpaid)- SaaS, Branding & Marketing - fully remote",
-   "company": "IndieKidz GmbH",
-   "logo": "",
-   "tags": [
-    "remote",
-    "graphic arts and communication design"
-   ],
-   "location": "Berlin",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-31",
-   "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/graphic-design-intern-unpaid-saas-branding-marketing-fully-remote-berlin-278497"
-  },
-  {
-   "id": "arb-remote-forward-deployed-ai-engineer-koln-288044",
-   "title": "Forward Deployed AI Engineer (m/w/d)",
-   "company": "ANGEHEUERT GmbH",
-   "logo": "",
-   "tags": [
-    "it",
-    "remote"
-   ],
-   "location": "Homeoffice",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-31",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044"
-  },
-  {
-   "id": "arb-remote-devex-engineering-manager-406714",
-   "title": "DevEx Engineering Manager",
-   "company": "prolific",
-   "logo": "",
-   "tags": [
-    "engineering"
-   ],
-   "location": "Remote",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-31",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-devex-engineering-manager-406714"
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-281286"
   },
   {
    "id": "arb-remote-junior-system-engineer-apeldoorn-191996",
@@ -120,6 +111,34 @@
    "salary_max": 0,
    "date": "2026-12-31",
    "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/remote-junior-system-engineer-apeldoorn-191996"
+  },
+  {
+   "id": "1139602",
+   "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+   "company": "CrowdStrike",
+   "logo": "",
+   "tags": [
+    "devops"
+   ],
+   "location": "US Only",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-30",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602"
+  },
+  {
+   "id": "1139601",
+   "title": "DevOps Engineer (US Remote)",
+   "company": "Motorola Solutions",
+   "logo": "",
+   "tags": [
+    "devops"
+   ],
+   "location": "US Only",
+   "salary_min": 0,
+   "salary_max": 0,
+   "date": "2026-12-30",
+   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601"
   },
   {
    "id": "1139586",
@@ -141,21 +160,6 @@
    "salary_max": 160000,
    "date": "2026-12-30",
    "url": "https://remoteOK.com/remote-jobs/remote-lead-salesforce-developer-fundingo-1139586"
-  },
-  {
-   "id": "arb-remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
-   "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
-   "company": "Autexis AG",
-   "logo": "",
-   "tags": [
-    "process",
-    "remote"
-   ],
-   "location": "Homeoffice",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-30",
-   "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179"
   },
   {
    "id": "1139578",
@@ -282,20 +286,6 @@
    "salary_max": 0,
    "date": "2026-12-23",
    "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457"
-  },
-  {
-   "id": "1139453",
-   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
-   "company": "CrowdStrike",
-   "logo": "",
-   "tags": [
-    "devops"
-   ],
-   "location": "Asia",
-   "salary_min": 0,
-   "salary_max": 0,
-   "date": "2026-12-23",
-   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453"
   },
   {
    "id": "1139438",
